@@ -2,6 +2,12 @@
     ✫ Версия 1.0.0
     © Copyright Плюшки для сайтов 2023
 */
+/* ✦ body ✦ *//* #region */
+body {/* Тема сайта: */
+  --bg: light-dark(#fff, #012);/* background: Фон сайта */
+  --Ct: light-dark(#000, #ccc);/* color:      Основной цвет текста */
+}
+/* ✦ body ✦ *//* #endregion */
 
 /* ✦ --all-.. .all-c.. Цвета ✦ *//* #region */
 .all-c0 {
@@ -52,13 +58,6 @@
   --all-C: light-dark(#ddd, #ccc);
 }
 /* ✦ --all- .all-c.. Цвета ✦ *//* #endregion */
-
-/* ✦ body ✦ *//* #region */
-body {/* Тема сайта: */
-  --bg: light-dark(#fff, #012);/* background: Фон сайта */
-  --Ct: light-dark(#000, #ccc);/* color:      Основной цвет текста */
-}
-/* ✦ body ✦ *//* #endregion */
 
 /* ✦ Всплывающая подсказка css (tooltip) 1.0.0 ✦ *//* #region */
     /* ✦✦ ! ✦✦ *//* #region */
